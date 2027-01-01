@@ -1,0 +1,8 @@
+{
+  "name": "the-lofty-shed-site",
+  "version": "1.0.0",
+  "description": "The Lofty Shed — Hampton Bays NY (t_47e5291d) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "the-lofty-shed",
+ "biz": "The Lofty Shed",
+ "detail_name": "The Lofty Shed",
+ "matched_name": "The Lofty Shed",
+ "matched_addr": "10 W Montauk Hwy, Hampton Bays, NY 11946",
+ "fid": "0x89e8f3ee97690715:0xccf8cf66d1c36d43",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-31T18:45:49-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhZXe6QilA9oBmy3nLmJTJcWwrzYIaYAeSBgfQHLfBHnz7-mz0dV7Yuor1nOPtWHd2-lAR6mRS7ESTeKKax8Nf7s4KoZPIBbQKX5lihLgLDO7d52IY85GxpMCM0Mc-zD3dqcy9mfPRFWWt6=w900-h675-p-k-no",
+   "bytes": 143102,
+   "w": 900,
+   "h": 675,
+   "sha256": "d7def73df8112043",
+   "alt": "The Lofty Shed storefront on West Montauk Highway at dusk \u2014 lit THE LOFTY SHED HAMPTONS sign and an Open sign above display windows full of home goods"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiHI6HfJQ9dIN1MH4qm4NX6SVnmNoxAhV65Jjrb0tVCEETmwqOyoXtFTjXt-DknfDmI1KerLgvUWw6VmgydD_s_hMWK9JGmpxXBz_0t9jnpYFtKOmMXlaDFmgCm4HdnZEIsk3zW-aN9baG2=w900-h675-p-k-no",
+   "bytes": 143956,
+   "w": 900,
+   "h": 675,
+   "sha256": "3ffc155558584f38",
+   "alt": "White boutique shelves styled like colorful works of art: vintage glassware, cobalt and pink stemware, ceramic bowls, transferware plates, candles and folded linens"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6p5wYcbVbgTdYJE86cL9UQGD5lsGuQxyTfLyyIFhb9pt2-XVlo5z5cCfqZGsSCvDz2DvHMD9WwslCnhYVnoYtwvO-SAwa6NuHgoF1DcVanuQQ5edXZDXOSccsuArhudmWVoF3MW5TpWse=w900-h675-p-k-no",
+   "bytes": 152575,
+   "w": 900,
+   "h": 675,
+   "sha256": "bac38c60a6ced72b",
+   "alt": "Styled vignette: a mustard spatter-glazed ceramic vase full of dahlias and marigolds beside tall brass candlesticks under an ornate mirror"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-fX5EYab-93OkNWwAy5lWGkNhW6SbJ-UgBvya9MwuywzHNoKbpAqOXv4N4P2KINC45I7-dx0x687b0Uaii2TUdio7fLSBGCpsB5I9rmpN0GoBX4nmFY_rLsvZhXOGM_vjL8O72WvU_AxV=w900-h675-p-k-no",
+   "bytes": 138030,
+   "w": 900,
+   "h": 675,
+   "sha256": "6a7c3184b6c0d18e",
+   "alt": "Flat-lay of vintage finds: blue-and-white transferware plates, pressed-glass footed bowls and tumblers, a brass candlestick and wooden salt mills on a striped runner"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhPMMGpHt8Eb1lae7kN9_nsmEULlXB1kaCeRg9eNfldghSfmHAsr0u_1LgsRehBMYOcilcCCAIw9wRczUNCQe0_EmcGKLgxLegNE-VhBIWSaUUkte8K25CfZu8LxLNoyrDdh-q6EKZooemB=w900-h675-p-k-no",
+   "bytes": 141166,
+   "w": 900,
+   "h": 675,
+   "sha256": "655a66e1d00a7c67",
+   "alt": "Boutique interior with white beams, woven-blade ceiling fans and pastel pottery on built-in shelves"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
